@@ -1,0 +1,6 @@
+{
+  "name": "ALOE GLOW – Pure Aloe Vera Gel Skincare",
+  "description": "ALOE GLOW: Pure Nature. Pure Care. Pure Glow. Luxury single-product botanical skincare featuring Pure Aloe Vera Gel, skincare guides, and demo storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
